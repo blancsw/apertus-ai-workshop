@@ -98,6 +98,39 @@ Then open your browser to the URL shown (typically `http://127.0.0.1:7860`).
 - "What can I do in the Swiss Alps during winter?"
 - "How do I get to the Matterhorn?"
 
+### Marp Presentations
+
+This project includes Marp-powered presentations for workshop slides.
+
+#### Setup
+
+Install the Marp CLI:
+```bash
+# Using npm
+npm install -g @marp-team/marp-cli
+
+# Or using uv with npx (no install needed)
+npx @marp-team/marp-cli --version
+```
+
+Alternatively, install the [Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) extension for live preview.
+
+#### Usage
+
+```bash
+# Preview in browser (live reload)
+npx @marp-team/marp-cli -p presentation.md
+
+# Export to HTML
+npx @marp-team/marp-cli presentation.md -o presentation.html
+
+# Export to PDF
+npx @marp-team/marp-cli presentation.md --pdf -o presentation.pdf
+
+# Export to PowerPoint
+npx @marp-team/marp-cli presentation.md --pptx -o presentation.pptx
+```
+
 ## API Models Used
 
 | Component   | Model                        | Purpose              |
@@ -113,6 +146,7 @@ ai-workshop/
 ├── api_tutorial.py      # Step-by-step API tutorial
 ├── rag_demo_gradio.py   # Interactive Gradio RAG demo
 ├── swiss_faq.py         # Sample FAQ knowledge base
+├── presentation.md      # Marp presentation slides
 ├── example.env          # Environment template
 ├── .env                 # Your credentials (not committed)
 └── README.md            # This file
